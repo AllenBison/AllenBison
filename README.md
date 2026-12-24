@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey there, I'm AllenBison
 
-<!--
-**AllenBison/AllenBison** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer who big on blogging
 
-Here are some ideas to get you started:
+- testing
+- debugging
+- side projects
+- 🌱 Learning Italian and Greek
+- 🎯 Interested in testing and debugging
+- 📍 Based in Padua, Italy
+- 💬 Ask me about open source
+- 📚 Learning Swift and Kotlin
+- 🔨 Building a browser extension
+- 📍 Around Padua, Italy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Thanks for reading — feel free to look around._
